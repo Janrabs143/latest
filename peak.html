@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peak</title>
+    <link rel="shortcut icon" href="favicon.jpg" type="image/x-icon">
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* background color */
+        body {
+
+            background: radial-gradient(circle at center, #00111f, #000814, #000307);
+            height: 103vh;
+            padding-top: 20px;
+            display: flex;
+            flex-direction: column; /* stack link above video */
+            align-items: center;    /* center horizontally */
+            font-family: Arial, sans-serif;
+
+        }
+
+        @keyframes gojoGlow {
+            0%   { background-color: #000814; }
+            50%  { background-color: #001f3f; }
+            100% { background-color: #000814; }
+        }
+        
+
+        /* return to homepage link */
+        a {
+            margin-bottom: 20px;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: white;
+            background: rgba(0, 200, 255, 0.15);
+            border: 2px solid rgba(0, 200, 255, 0.6);
+            border-radius: 8px;
+            transition: 0.2s;
+            margin-top: -5px;
+        }
+
+        a:hover {
+            background: rgba(0, 200, 255, 0.3);
+            transform: scale(1.05);
+            color: magenta;
+        }
+
+        /* video container */
+        .videobang {
+            width: 80%;
+            max-width: 1000px;
+            border-radius: 18px;
+            
+            overflow: hidden;
+
+            box-shadow: 
+                0 0 25px rgba(0, 170, 255, 0.7),
+                0 0 55px rgba(0, 230, 255, 0.5),
+                0 0 80px rgba(0, 255, 255, 0.3);
+
+            border: 2px solid rgba(0, 200, 255, 0.4);
+        }
+        
+         
+
+        video {
+            width: 100%;
+            display: block;
+            
+        }
+    </style>
+</head>
+<body>
+
+    
+    <a href="index.html">⬅ Return to Homepage</a>
+
+    <div class="videobang">
+        <video controls autoplay loop>
+            <source src="Peak.mp4" type="video/mp4">
+            <source src="peak">
+        </video>
+    </div>
+
+</body>
+</html>
